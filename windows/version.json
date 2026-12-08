@@ -1,6 +1,6 @@
 {
-  "version": "1.0.12",
+  "version": "1.0.13",
   "url": "https://github.com/turrican1001/LkwNavi-Updates/raw/main/windows/SpedinaviDispo-Setup.exe",
-  "sha256": "bcebed90bb0f1ccfb9b6e14b0abda41a0cb60b2fdc909eecc6f8cedac8574865",
-  "notes": "Header-Foto über die ganze Breite, Header und Logo im Programm zuschneiden. Anmeldung mit dem Namen statt E-Mail, E-Mail für Disponenten freiwillig."
+  "sha256": "785000edacb490d60e8a72400b80044ba77af2c72ab784c048f8b05883b11c66",
+  "notes": "Neu: „Tour aus Lieferscheinen“ – mehrere Lieferscheine auswählen, hineinziehen oder mit Strg+V einfügen und als eine Sendung an den LKW schicken."
 }
