@@ -1,0 +1,8 @@
+{
+  "versionCode": 241,
+  "versionName": "0.26.141-privat",
+  "apk": "https://raw.githubusercontent.com/turrican1001/LkwNavi-Updates/main/privat/SpedinaviTomTom.bin",
+  "notes": "Spedinavi 0.26.141 – Adresse aus dem Auftragsbild: Straßen ohne „-straße/-weg“ (z. B. „Askay 34“) werden erkannt, Firmenname bleibt erhalten. TomTom-Version aktualisiert sich ab jetzt selbst.",
+  "iv": "bca23d68660fcca4dbab2b0ecd76d61e",
+  "sha256": "6d535055421c672454492d8905b376ee5a5f9f835291df3c4eae1a45ba3c6f8c"
+}
