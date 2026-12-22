@@ -1,6 +1,6 @@
 {
-  "version": "1.0.13",
+  "version": "1.0.15",
   "url": "https://github.com/turrican1001/LkwNavi-Updates/raw/main/windows/SpedinaviDispo-Setup.exe",
-  "sha256": "785000edacb490d60e8a72400b80044ba77af2c72ab784c048f8b05883b11c66",
-  "notes": "Neu: „Tour aus Lieferscheinen“ – mehrere Lieferscheine auswählen, hineinziehen oder mit Strg+V einfügen und als eine Sendung an den LKW schicken."
+  "sha256": "a4bc97bdf432a5697a56f9df2585b6dcf940c5cb214bf72deb9ea09ccfce6314",
+  "notes": "Neu: Frachtbörse mit Rückladungen für eure LKW, Palettenkonto, Standzeiten, Fristen + Führerscheinkontrolle, Rechnungen und Stellenanzeigen (Jobbörse)."
 }
